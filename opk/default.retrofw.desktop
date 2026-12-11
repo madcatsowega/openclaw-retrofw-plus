@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=OpenClaw
+Comment=Captain Claw (1997) — needs CLAW.REZ
+Exec=openclaw.sh
+Terminal=false
+Type=Application
+StartupNotify=true
+Icon=icon
+Categories=games;
+X-OD-Manual=README.txt

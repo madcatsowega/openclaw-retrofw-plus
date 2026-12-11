@@ -1,0 +1,6 @@
+#ifndef OPENCLAW_AUX_MIDI_SYSTEM_H
+#define OPENCLAW_AUX_MIDI_SYSTEM_H
+
+#define WANT_FMMIDI 1
+
+#endif
