@@ -72,3 +72,9 @@ make opk
 
 - Upstream engine: [**pjasicek/OpenClaw**](https://github.com/pjasicek/OpenClaw), licensed under **GPL-3.0**.
 - *Captain Claw* and `CLAW.REZ` are property of Monolith Productions / Warner Bros. Games and are **not** distributed in this repository or release.
+
+---
+
+## About This Project
+
+This is a personal hobby project built for my own RS-97 Plus using AI-assisted workflows, with all features and builds tested on real hardware. I'm sharing it as-is in case others find it useful, but I'm not accepting pull requests or providing ongoing support / issue triage. Feel free to fork the repository and adapt it however you like!
